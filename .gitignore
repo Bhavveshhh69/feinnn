@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment variables (API keys)
+.env
+
+# Test / local runtime files
+test_frame.jpg
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Virtual environments (if created later)
+venv/
